@@ -16,10 +16,14 @@ Content is for car, including car motion, color setting, keyboard control...etc.
 * OnTriggerEnter2D(Collider2D other):if the car touches the check point, it will change the color for one second, then change back.
   
 #### CheckPoint
-Content is for some objects which have some specific task.
+Content is for some objects which have some specific task.<br/>
 **Function :**
 * OnTriggerEnter2D(Collider2D other):if check point is touched, it will destroy itself.
 #### ObstacleEntity
 Content is for some objects which have some specific task, and will not move after collision.
+**Function :**
+* Start():set the obstacle component.
+* OnCollisionEnter2D(Collision collision):if the obstacle is collided, it changes the color to red.
+* OnCollisionExit2D(Collision collision):if the obstacle stop colliding, it changes back color to white.
 #### TracingCamera
 Content is the setting of the camera.

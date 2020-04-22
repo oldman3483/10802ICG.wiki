@@ -5,7 +5,7 @@
 #### CarEntity:
 Content is for car, including car motion, color setting, keyboard control...etc. <br/>
 **Function :**
-![](https://imgur.com/ddOwK47)
+![](https://imgur.com/ddOwK47)<br/>    **Url : https://imgur.com/ddOwK47**
 * Start(): show up the current gear of the car, and explain how to change the gear.
 * FixedUpdate(): decide which gear it is now, setting the speed up and reverse, and also show up the current velocity.
 * ChangeColor(Color color): change the color of the car(Sprite).
@@ -19,15 +19,19 @@ Content is for car, including car motion, color setting, keyboard control...etc.
 #### CheckPoint
 Content is for some objects which have some specific task.<br/>
 **Function :**
+![](https://imgur.com/P102QwG)<br/> **Url :** https://imgur.com/P102QwG
 * OnTriggerEnter2D(Collider2D other):if check point is touched, it will destroy itself.
 #### ObstacleEntity
-Content is for some objects which have some specific task, and will not move after collision.
+Content is for some objects which have some specific task, and will not move after collision.<br/>
 **Function :**
+![](https://imgur.com/undefined) <br/> **Url :** https://imgur.com/undefined
 * Start():set the obstacle component.
 * OnCollisionEnter2D(Collision collision):if the obstacle is collided, it changes the color to red.
 * OnCollisionExit2D(Collision collision):if the obstacle stop colliding, it changes back color to white.
 #### TracingCamera
-Content is the setting of the camera.
+Content is the setting of the camera. <br/>
+**Function :**
+![](https://imgur.com/nTdnFES) <br/>    **Url : https://imgur.com/nTdnFES
 * LateUpdate():the camera will trace the car, if the car exceed the camera window, but not real time tracing, it will be late a little bit.
 
 **Extra :** <br/>

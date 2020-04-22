@@ -5,7 +5,7 @@
 #### CarEntity:
 Content is for car, including car motion, color setting, keyboard control...etc. <br/>
 **Function :**
-![](https://imgur.com/f7E6KKv)
+![](https://imgur.com/ddOwK47)
 * Start(): show up the current gear of the car, and explain how to change the gear.
 * FixedUpdate(): decide which gear it is now, setting the speed up and reverse, and also show up the current velocity.
 * ChangeColor(Color color): change the color of the car(Sprite).

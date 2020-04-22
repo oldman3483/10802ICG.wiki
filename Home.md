@@ -5,6 +5,7 @@
 #### CarEntity:
 Content is for car, including car motion, color setting, keyboard control...etc. <br/>
 **Function :**
+![](https://imgur.com/f7E6KKv)
 * Start(): show up the current gear of the car, and explain how to change the gear.
 * FixedUpdate(): decide which gear it is now, setting the speed up and reverse, and also show up the current velocity.
 * ChangeColor(Color color): change the color of the car(Sprite).
@@ -30,6 +31,6 @@ Content is the setting of the camera.
 * LateUpdate():the camera will trace the car, if the car exceed the camera window, but not real time tracing, it will be late a little bit.
 
 **Extra :** <br/>
-If the car reverses, the color will change to gray to represent it is reversing.
-Set a streetlamp between the parking space.
-Set a box to prevent the car exceed the place. 
+If the car reverses, the color will change to gray to represent it is reversing.<br/>
+Set a streetlamp between the parking space.<br/>
+Set a box to prevent the car exceed the place. <br/>

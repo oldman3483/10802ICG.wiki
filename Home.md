@@ -13,10 +13,12 @@ Content is for car, including car motion, color setting, keyboard control...etc.
 * OnCollisionEnter2D(Collision collision):if collision occurs, car will stop and change the color to red.
 * OnCollisionStay2D(Collision collision):if collision occurs, car will stop and stay at the place, not move the obstacle.
 * OnCollisionExit2D(Collision collision):if the car stop colliding, the color of the car change to white.
-* OnTriggerEnter2D(Collider2D other):if the car touch the check point, it will change the color for one second, then change back.
+* OnTriggerEnter2D(Collider2D other):if the car touches the check point, it will change the color for one second, then change back.
   
 #### CheckPoint
 Content is for some objects which have some specific task.
+**Function :**
+* OnTriggerEnter2D(Collider2D other):if check point is touched, it will destroy itself.
 #### ObstacleEntity
 Content is for some objects which have some specific task, and will not move after collision.
 #### TracingCamera

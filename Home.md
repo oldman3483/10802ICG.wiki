@@ -5,8 +5,15 @@
 #### CarEntity:
 Content is for car, including car motion, color setting, keyboard control...etc. <br/>
 **Function :**
-* void Start(): show up the current gear of the car, and explain how to change the gear.
+* Start(): show up the current gear of the car, and explain how to change the gear.
 * FixedUpdate(): decide which gear it is now, setting the speed up and moved back, and also show up the current velocity.
+* ChangeColor(Color color): change the color of the car(Sprite).
+* ResetColor():change color to white.
+* Stop():set the velocity of 0.
+* OnCollisionEnter2D(Collision collision):if collision occurs, car will stop and change the color to red.
+* OnCollisionStay2D(Collision collision):if collision occurs, car will stop and stay at the place, not move the obstacle.
+* OnCollisionExit2D(Collision collision):if the car stop colliding, the color of the car change to white.
+* OnTriggerEnter2D(Collider2D other):if the car touch the check point, it will change the color for one second, then change back.
   
 #### CheckPoint
 Content is for some objects which have some specific task.

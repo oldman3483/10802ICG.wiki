@@ -13,7 +13,10 @@ There are two camera in the scene, one is the free camera which can be controlle
 * SelectCamera(int index): Select the specific index of camera.<br>
  
 #### FreeCamera:
+ The sight will move to where the mouse is, and the camera will move by the keyboard. <br> 
 **Function :**
+* Start(): Initialize the position of the mouse. <br>
+* Update(): By pressing the "w", "s", "a", "d", "z", and "x", the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is. <br>
 #### Jib:
 **Function :**
 #### PrimitivesGenerator:

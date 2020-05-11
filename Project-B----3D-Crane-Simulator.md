@@ -22,6 +22,9 @@ The action of the jib is including rotation in clockwise or counterclockwise. <b
 **Function :**
 * Update(): By pressing the right arrow button and the left arrow button, the jib rotates in clockwise or counterclockwise. <br>  
 #### PrimitivesGenerator:
+Generate some cubes which can be hang by the hook. <br>
 **Function :**
+* Start(): Use the function GeneratePrimives() to generate 20 cubes. <br>
+* GeneratePrimives(GameObject primitive, int count): 
 #### Trolley:
 **Function :**

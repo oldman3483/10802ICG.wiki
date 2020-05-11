@@ -25,6 +25,8 @@ The action of the jib is including rotation in clockwise or counterclockwise. <b
 Generate some cubes which can be hang by the hook. <br>
 **Function :**
 * Start(): Use the function GeneratePrimives() to generate 20 cubes. <br>
-* GeneratePrimives(GameObject primitive, int count): 
+* GeneratePrimives(GameObject primitive, int count): Instantiate the GameObject and put on the random position. <br>
 #### Trolley:
+The volley moves toward and backward. <br>
 **Function :**
+* Update(): By pressing the up arrow button and the down arrow button, the volley moves toward and backward. <br>  

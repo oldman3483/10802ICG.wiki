@@ -18,7 +18,9 @@ There are two camera in the scene, one is the free camera which can be controlle
 * Start(): Initialize the position of the mouse. <br>
 * Update(): By pressing the "w", "s", "a", "d", "z", and "x", the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is. <br>
 #### Jib:
+The action of the jib is including rotation in clockwise or counterclockwise. <br>
 **Function :**
+* Update(): By pressing the right arrow button and the left arrow button, the jib rotates in clockwise or counterclockwise. <br>  
 #### PrimitivesGenerator:
 **Function :**
 #### Trolley:

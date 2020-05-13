@@ -9,7 +9,9 @@
 * Use 'e' and 'q' control the hook up and down.<br>
 * Use 'Up Arrow' and 'Down Arrow' control the trolley ahead and back. <br>
 * Use 'Right Arrow' and 'Left Arrow' control the jib rotating in clockwise or counterclockwise.<br>
-* Use 'Space' to attach or detatch the object.
+* Use 'Space' to attach or detatch the object. <br>
+
+* Control the crane to hang up the cube which is on the ground to the top of the building, if the cube turns green means the task successful. <br>
 
 ### Objects:
 [Object hierarchy](https://imgur.com/ICRXRSY)<br>
@@ -70,5 +72,6 @@ The volley moves toward and backward. <br>
 
 
 ### Extra:
-
+* Add the building.<br>
+* Set the detection on the top of the building, if the cube is put on it, it will turn to green, means successful.
 

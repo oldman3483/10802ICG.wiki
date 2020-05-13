@@ -3,13 +3,19 @@
 ### Game Picture:
 
 ### Document:
+* Use 'c' to switch the camera between hook camera and free camera.<br>
+* Use 'w', 's', 'a', 'd', 'z', and 'x', to make the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is.<br>
+* Use 'e' and 'q' control the hook up and down.<br>
+* Use 'Up Arrow' and 'Down Arrow' control the trolley ahead and back. <br>
+* Use 'Right Arrow' and 'Left Arrow' control the jib rotating in clockwise or counterclockwise.<br>
+* Use 'Space' to attach or detatch the object.
 
 ### Objects:
 * FreeCamera: The camera can move by keyboard and mouse. <br>
 * Primitive Generator: Generate some cubes which can be hang up by the hook. <br>
-* Map:Including (1) Building: Can be put something on it. (2)Plane: Support all the objects.
-* Tower crane:Including 4 part (1) jib:Rotate in 360 degree.<br> (2)trolley:Move toward and backward (3)hook:Hang up object. There is a hook-camera which the sight is displayed below the hook. (4)towermast: base of the crane.
-* Camera center:Switch the cameras.
+* Map: Including <br>(1) Building: Can be put something on it. <br>(2)Plane: Support all the objects.
+* Tower crane: Including 4 part <br>(1) jib:Rotate in 360 degree.<br> (2) trolley:Move toward and backward <br> (3) hook:Hang up object. There is a hook-camera which the sight is displayed below the hook. <br>(4) towermast: base of the crane.<br>
+* Camera center: Switch the cameras.
 
 
 
@@ -20,7 +26,7 @@ Set up a hook which can hang the cube and move it up and down by pressing 'q' an
 **Function :**
 * Update():By pressing 'q' and 'e', the hook can move up and down between trolley and cubes. The hook can detect whether there is something below the hook, if yes, in certain distance, the hook will stretch a line to hang it up. <br> 
 * UpdateCable(): if the hook joins to something, the cable will be enabled to stretch to hang it up. <br> 
-* AttatchOrDetatch(): If the hook doesn't join something and it detects something, the hook will join the object which is detected, and turn it to red. If it detatches the object, it turns back to blue. <br>
+* AttatchOrDetatch(): If the hook doesn't join something and it detects something, press 'Space', the hook will join the object which is detected, and turn it to red. If it detatches the object, it turns back to blue. <br>
 * DetectObject():Set a ray from the hook downward to everything below it and if the ray hits something, the object which is hit will turn to yellow, represent that it is detected.<br> 
 * RecoverClickedObject():Recover the detected object color. <br>
 
@@ -45,7 +51,7 @@ There are two camera in the scene, one is the free camera which can be controlle
  The sight will move to where the mouse is, and the camera will move by the keyboard. <br> 
 **Function :**
 * Start(): Initialize the position of the mouse. <br>
-* Update(): By pressing the "w", "s", "a", "d", "z", and "x", the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is. <br>
+* Update(): By pressing the 'w', 's', 'a', 'd', 'z', and 'x', the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is. <br>
 #### Jib:
 The action of the jib is including rotation in clockwise or counterclockwise. <br>
 **Function :**

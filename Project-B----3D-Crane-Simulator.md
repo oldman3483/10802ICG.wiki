@@ -1,7 +1,8 @@
 ## Project B -- 3D Crane Simulator
 
 ### Game Picture:
-
+![Game picture 1](https://imgur.com/VqI57xJ)<br>
+![Game picture 2](https://imgur.com/N3LL3jv)<br>
 ### Document:
 * Use 'c' to switch the camera between hook camera and free camera.<br>
 * Use 'w', 's', 'a', 'd', 'z', and 'x', to make the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is.<br>
@@ -11,6 +12,7 @@
 * Use 'Space' to attach or detatch the object.
 
 ### Objects:
+![Object hierarchy](https://imgur.com/ICRXRSY)<br>
 * FreeCamera: The camera can move by keyboard and mouse. <br>
 * Primitive Generator: Generate some cubes which can be hang up by the hook. <br>
 * Map: Including <br>(1) Building: Can be put something on it. <br>(2)Plane: Support all the objects.
@@ -65,3 +67,8 @@ Generate some cubes which can be hang by the hook. <br>
 The volley moves toward and backward. <br>
 **Function :**
 * Update(): By pressing the up arrow button and the down arrow button, the volley moves toward and backward. <br>  
+
+
+### Extra:
+
+

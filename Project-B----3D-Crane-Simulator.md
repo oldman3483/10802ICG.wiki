@@ -14,7 +14,7 @@
 * Control the crane to hang up the cube which is on the ground to the top of the building, if the cube turns green means the task successful. <br>
 
 ### Objects:
-[Object hierarchy](https://imgur.com/ICRXRSY)<br>
+[Object hierarchy](https://imgur.com/g0NVq9k)<br>
 * FreeCamera: The camera can move by keyboard and mouse. <br>
 * Primitive Generator: Generate some cubes which can be hang up by the hook. <br>
 * Map: Including <br>(1) Building: Can be put something on it. <br>(2)Plane: Support all the objects.

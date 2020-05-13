@@ -1,5 +1,11 @@
 ## Project B -- 3D Crane Simulator
 
+### Game Picture:
+
+### Document:
+
+### Objects:
+
 ### Script:
 
 #### FlyingHook:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/FlyingHook.cs)
@@ -11,8 +17,14 @@ Set up a hook which can hang the cube and move it up and down by pressing 'q' an
 * DetectObject():Set a ray from the hook downward to everything below it and if the ray hits something, the object which is hit will turn to yellow, represent that it is detected.<br> 
 * RecoverClickedObject():Recover the detected object color. <br>
 
+
 #### Detect:
+Detect whether something is lay on the top of the building, if yes, turn the object to green.<br> 
 **Function:**
+ChangeColor(Color color): Change the object to specific color.<br>
+OnCollisionEnter(Collision collision):At the moment, if the object is collided, and in certain position, it turns to green. <br>
+OnCollisionStay(Collision collision):After collision, if it stay at the same place, still change the color to green.<br>
+
 
 #### CameraCenter:
 There are two camera in the scene, one is the free camera which can be controlled by the mouse and keyboard to move the camera, the other one is under the volley toward to the floor. Utilize camera center to switch above two camera by pressing "C" .<br>

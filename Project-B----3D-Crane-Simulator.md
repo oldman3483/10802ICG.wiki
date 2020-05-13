@@ -8,7 +8,8 @@ Set up a hook which can hang the cube and move it up and down by pressing 'q' an
 * Update():By pressing 'q' and 'e', the hook can move up and down between trolley and cubes. The hook can detect whether there is something below the hook, if yes, in certain distance, the hook will stretch a line to hang it up. <br> 
 * UpdateCable(): if the hook joins to something, the cable will be enabled to stretch to hang it up. <br> 
 * AttatchOrDetatch(): If the hook doesn't join something and it detects something, the hook will join the object which is detected, and turn it to red. If it detatches the object, it turns back to blue. <br>
-* DetectObject():
+* DetectObject():Set a ray from the hook downward to everything below it and if the ray hits something, the object which is hit will turn to yellow, represent that it is detected.<br> 
+* RecoverClickedObject():Recover the detected object color. <br>
 
 #### Detect:
 **Function:**

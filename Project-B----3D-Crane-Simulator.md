@@ -2,8 +2,15 @@
 
 ### Script:
 
-#### FlyingHook:
+#### FlyingHook:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/FlyingHook.cs)
+Set up a hook which can hang the cube and move it up and down by pressing 'q' and 'e'. <br> 
 **Function :**
+* Update():By pressing 'q' and 'e', the hook can move up and down between trolley and cubes. The hook can detect whether there is something below the hook, if yes, in certain distance, the hook will stretch a line to hang it up.
+* 
+
+#### Detect:
+**Function:**
+
 #### CameraCenter:
 There are two camera in the scene, one is the free camera which can be controlled by the mouse and keyboard to move the camera, the other one is under the volley toward to the floor. Utilize camera center to switch above two camera by pressing "C" .<br>
 **Function :** <br>

@@ -31,7 +31,7 @@ Set up a hook which can hang the cube and move it up and down by pressing 'q' an
 * RecoverClickedObject():Recover the detected object color. <br>
 
 
-#### Detect:
+#### Detect:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/Detect.cs)
 Detect whether something is lay on the top of the building, if yes, turn the object to green.<br> 
 **Function:**
 * ChangeColor(Color color): Change the object to specific color.<br>
@@ -39,7 +39,7 @@ Detect whether something is lay on the top of the building, if yes, turn the obj
 * OnCollisionStay(Collision collision):After collision, if it stay at the same place, still change the color to green.<br>
 * OnCollisionExit(Collision collision):After collision, if it stops colliding, turn the color back to blue. <br> 
 
-#### CameraCenter:
+#### CameraCenter:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/CameraCenter.cs)
 There are two camera in the scene, one is the free camera which can be controlled by the mouse and keyboard to move the camera, the other one is under the volley toward to the floor. Utilize camera center to switch above two camera by pressing "C" .<br>
 **Function :** <br>
 * Start(): Initialize the index 0 camera.<br>
@@ -47,21 +47,21 @@ There are two camera in the scene, one is the free camera which can be controlle
 * NextCamera(): Choose next index of camera.<br>
 * SelectCamera(int index): Select the specific index of camera.<br>
  
-#### FreeCamera:
+#### FreeCamera:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/FreeCamera.cs)
  The sight will move to where the mouse is, and the camera will move by the keyboard. <br> 
 **Function :**
 * Start(): Initialize the position of the mouse. <br>
 * Update(): By pressing the 'w', 's', 'a', 'd', 'z', and 'x', the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is. <br>
-#### Jib:
+#### Jib:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/Jib.cs)
 The action of the jib is including rotation in clockwise or counterclockwise. <br>
 **Function :**
 * Update(): By pressing the right arrow button and the left arrow button, the jib rotates in clockwise or counterclockwise. <br>  
-#### PrimitivesGenerator:
+#### PrimitivesGenerator:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/PrimitivesGenerator.cs)
 Generate some cubes which can be hang by the hook. <br>
 **Function :**
 * Start(): Use the function GeneratePrimives() to generate 20 cubes. <br>
 * GeneratePrimives(GameObject primitive, int count): Instantiate the GameObject and put on the random position. <br>
-#### Trolley:
+#### Trolley:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/trolley.cs)
 The volley moves toward and backward. <br>
 **Function :**
 * Update(): By pressing the up arrow button and the down arrow button, the volley moves toward and backward. <br>  

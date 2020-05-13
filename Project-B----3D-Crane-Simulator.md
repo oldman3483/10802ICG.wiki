@@ -5,6 +5,13 @@
 ### Document:
 
 ### Objects:
+* FreeCamera: The camera can move by keyboard and mouse. <br>
+* Primitive Generator: Generate some cubes which can be hang up by the hook. <br>
+* Map:Including (1) Building: Can be put something on it. (2)Plane: Support all the objects.
+* Tower crane:Including 4 part (1)jib:Rotate in 360 degree.(2)trolley:Move toward and backward (3)hook:Hang up object. There is a hook-camera which the sight is displayed below the hook. (4)towermast: base of the crane.
+* Camera center:Switch the cameras.
+
+
 
 ### Script:
 
@@ -21,10 +28,10 @@ Set up a hook which can hang the cube and move it up and down by pressing 'q' an
 #### Detect:
 Detect whether something is lay on the top of the building, if yes, turn the object to green.<br> 
 **Function:**
-ChangeColor(Color color): Change the object to specific color.<br>
-OnCollisionEnter(Collision collision):At the moment, if the object is collided, and in certain position, it turns to green. <br>
-OnCollisionStay(Collision collision):After collision, if it stay at the same place, still change the color to green.<br>
-
+* ChangeColor(Color color): Change the object to specific color.<br>
+* OnCollisionEnter(Collision collision):At the moment, if the object is collided, and in certain position, it turns to green. <br>
+* OnCollisionStay(Collision collision):After collision, if it stay at the same place, still change the color to green.<br>
+* OnCollisionExit(Collision collision):After collision, if it stops colliding, turn the color back to blue. <br> 
 
 #### CameraCenter:
 There are two camera in the scene, one is the free camera which can be controlled by the mouse and keyboard to move the camera, the other one is under the volley toward to the floor. Utilize camera center to switch above two camera by pressing "C" .<br>

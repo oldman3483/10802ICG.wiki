@@ -8,7 +8,7 @@
 * FreeCamera: The camera can move by keyboard and mouse. <br>
 * Primitive Generator: Generate some cubes which can be hang up by the hook. <br>
 * Map:Including (1) Building: Can be put something on it. (2)Plane: Support all the objects.
-* Tower crane:Including 4 part (1)jib:Rotate in 360 degree.(2)trolley:Move toward and backward (3)hook:Hang up object. There is a hook-camera which the sight is displayed below the hook. (4)towermast: base of the crane.
+* Tower crane:Including 4 part (1) jib:Rotate in 360 degree.<br> (2)trolley:Move toward and backward (3)hook:Hang up object. There is a hook-camera which the sight is displayed below the hook. (4)towermast: base of the crane.
 * Camera center:Switch the cameras.
 
 

@@ -38,11 +38,11 @@
 可將全測站起始角度設置為0，且可計算操作全測站時的水平轉角以及與測得物體的距離。<br>
 設有免稜鏡與稜鏡的模式，利用'n', 'm' 鍵切換。<br>
 **Function :**
-* Update():
-* DetectObject():
-* RecoverDetectObject():
-* CalculateDistance():
-* IsMirror():
+* Update():藉由使用方向鍵對全測站進行水平與垂直旋轉和'n', 'm' 鍵切換模式與 'leftAlt' 歸0轉角以及 'space' 鍵發射雷射光偵測物體
+* DetectObject():發射雷射光回傳打到的第一個物件，藉此可知道是否有偵測到物體，並得到該物體的資訊
+* RecoverDetectObject():恢復原本偵測物體的顏色與釋放原本被偵測物體的物件
+* CalculateDistance():計算發射雷射光所打到的物體的距離
+* IsMirror():判斷照準發射雷射光的物體是否為稜鏡，以搭配全測站不同模式下的功能
 * CalculateAngle(): 計算水平旋轉至當下位置時的角度
 * SetAngleZero(): 將水平轉角的初始值歸0
 

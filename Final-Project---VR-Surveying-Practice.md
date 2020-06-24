@@ -49,42 +49,42 @@ instrument : 包含三角架與全測站物件<br>
 **Function :**
 >* `Update()` : 偵測目前的垂直轉角，超過一定角度，將會旋轉鏡頭
 
-#### totalStation:[Code]()
+#### `totalStation.cs`:[Code]()
 >作為全測站的操作程式，利用方向鍵對全測站進行水平與垂直旋轉。<br>
 可將全測站起始角度設置為0，且可計算操作全測站時的水平轉角以及與測得物體的距離。<br>
 設有免稜鏡與稜鏡的模式，利用'n', 'm' 鍵切換。<br>
 
 **Function :**
->* Update():藉由使用方向鍵對全測站進行水平與垂直旋轉和'n', 'm' 鍵切換模式與 'leftAlt' 歸0轉角以及 'space' 鍵發射雷射光偵測物體
->* DetectObject():發射雷射光回傳打到的第一個物件，藉此可知道是否有偵測到物體，並得到該物體的資訊
->* RecoverDetectObject():恢復原本偵測物體的顏色與釋放原本被偵測物體的物件
->* CalculateDistance():計算發射雷射光所打到的物體的距離
->* IsMirror():判斷照準發射雷射光的物體是否為稜鏡，以搭配全測站不同模式下的功能
->* CalculateAngle(): 計算水平旋轉至當下位置時的角度
->* SetAngleZero(): 將水平轉角的初始值歸0
+>* `Update()`:藉由使用方向鍵對全測站進行水平與垂直旋轉和'n', 'm' 鍵切換模式與 'leftAlt' 歸0轉角以及 'space' 鍵發射雷射光偵測物體
+>* `DetectObject()`:發射雷射光回傳打到的第一個物件，藉此可知道是否有偵測到物體，並得到該物體的資訊
+>* `RecoverDetectObject()`:恢復原本偵測物體的顏色與釋放原本被偵測物體的物件
+>* `CalculateDistance()`:計算發射雷射光所打到的物體的距離
+>* `IsMirror()`:判斷照準發射雷射光的物體是否為稜鏡，以搭配全測站不同模式下的功能
+>* `CalculateAngle()`: 計算水平旋轉至當下位置時的角度
+>* `SetAngleZero()`: 將水平轉角的初始值歸0
 
 
-#### PlayerBehave:[Code]()
+#### `PlayerBehave.cs`:[Code]()
 >掛載在Player Object上，模擬拿取和放下全測站的功能 <br>
 
 **Function :**
->* Update(): 藉由按下 'T' 可以拿起儀器，按下 'P' 放置儀器在Player所在的位置<br>
+>* `Update()`: 藉由按下 'T' 可以拿起儀器，按下 'P' 放置儀器在Player所在的位置<br>
 
-#### ShowResultText:[Code]()
+#### `ShowResultText.cs`:[Code]()
 >呈現計算後的數值於設定好的UI介面上 <br>
 
 **Function :**
->* Update(): 當按下'Space'的同時，才會在特定的視野顯示欲呈現的文字<br>
+>* `Update()`: 當按下'Space'的同時，才會在特定的視野顯示欲呈現的文字<br>
 
-#### QuitGame:[Code]()
+#### `QuitGame.cs`:[Code]()
 >按下 'esc' 鍵，會產生結束遊戲的視窗，含 'Cancel' 和 'Quit' 兩個按鈕。<br>
 
 **Function :**
->* GUIAlphaColor_0_to_1(): 讓視窗出現時是漸變的出現，利用調整alpha值的方法
->* Awake(): 在螢幕中間產生方形的視窗介面
->* OnGUI(): 顯示視窗
->* QuitWindow(int windowID): 在視窗內寫入文字與加上兩個按鈕，分別是 'Quit' 和 'Cancel'
->* Update(): 按下 'escape' 鍵就會產生視窗
+>* `GUIAlphaColor_0_to_1()`: 讓視窗出現時是漸變的出現，利用調整alpha值的方法
+>* `Awake()`: 在螢幕中間產生方形的視窗介面
+>* `OnGUI()`: 顯示視窗
+>* `QuitWindow(int windowID)`: 在視窗內寫入文字與加上兩個按鈕，分別是 'Quit' 和 'Cancel'
+>* `Update()`: 按下 'escape' 鍵就會產生視窗
 
 ### Extra:
 利用sprite 與 sprite mask 的相互搭配產生模擬鏡筒與具有十字絲可瞄準的畫面(如下圖)

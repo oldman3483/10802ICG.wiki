@@ -20,7 +20,7 @@
 * Canvas : 存放各式介面物件與按鈕 
 * GameManager : 讓Canvas中的Start button 可以啟動功能，藉此切換場景，掛載`GameManager1.cs`
 ### Script:
-#### `GameManager1.cs`:[Code]()
+#### `GameManager1.cs`:[Code](https://github.com/oldman3483/10802ICG/blob/master/VR_survey_proj/Assets/GameManager1.cs)
 **Function :**
 > * `OnStartGame()`: 切換至另外一個Scene
 
@@ -51,14 +51,14 @@
 * Canvas : 放置各種UI介面的呈現物件
 
 ### Script:
-#### `FreeCameraEntity.cs`:[Code]()
+#### `FreeCameraEntity.cs`:[Code](https://github.com/oldman3483/10802ICG/blob/master/VR_survey_proj/Assets/FreeCameraEntity.cs)
 > 使用於Player Object作為使用者視角，進行走動與操作儀器。<br>
 
 **Function :**
 >* `Start()`: 初始化滑鼠的位置，用於之後能利用滑鼠旋轉視野方向 <br>
 >* `Update()`: 使用 'w', 's', 'a' 和 'd' 鍵 '向前', '向後', '向左' 和 '向右' 移動視角。按住滑鼠左鍵即可移動視野，視野將會隨著滑鼠位置移動。 <br>
 
-#### `CameraCenter.cs`:[Code]()
+#### `CameraCenter.cs`:[Code](https://github.com/oldman3483/10802ICG/blob/master/VR_survey_proj/Assets/CameraCenter.cs)
 >本專案中設置兩個鏡頭，此Script作為鏡頭的中控台可利用按鍵 'c' 進行鏡頭切換。<br>
 
 **Function :**
@@ -68,13 +68,13 @@
 >* `NextCamera()`: 相機index+1, 但不會大於向技術目
 
 
-#### `TeleCam.cs`:[Code]()
+#### `TeleCam.cs`:[Code](https://github.com/oldman3483/10802ICG/blob/master/VR_survey_proj/Assets/TeleCam.cs)
 >當垂直轉角>90會有鏡頭反轉的問題，此程式將會將鏡頭旋轉回來
 
 **Function :**
 >* `Update()` : 偵測目前的垂直轉角，超過一定角度，將會旋轉鏡頭
 
-#### `totalStation.cs`:[Code]()
+#### `totalStation.cs`:[Code](https://github.com/oldman3483/10802ICG/blob/master/VR_survey_proj/Assets/totalStation.cs)
 >作為全測站的操作程式，利用方向鍵對全測站進行水平與垂直旋轉。<br>
 可將全測站起始角度設置為0，且可計算操作全測站時的水平轉角以及與測得物體的距離。<br>
 設有免稜鏡與稜鏡的模式，利用'n', 'm' 鍵切換。<br>
@@ -89,19 +89,19 @@
 >* `SetAngleZero()`: 將水平轉角的初始值歸0
 
 
-#### `PlayerBehave.cs`:[Code]()
+#### `PlayerBehave.cs`:[Code](https://github.com/oldman3483/10802ICG/blob/master/VR_survey_proj/Assets/PlayerBehave.cs)
 >掛載在Player Object上，模擬拿取和放下全測站的功能 <br>
 
 **Function :**
 >* `Update()`: 藉由按下 'T' 可以拿起儀器，按下 'P' 放置儀器在Player所在的位置<br>
 
-#### `ShowResultText.cs`:[Code]()
+#### `ShowResultText.cs`:[Code](https://github.com/oldman3483/10802ICG/blob/master/VR_survey_proj/Assets/ShowResultText.cs)
 >呈現計算後的數值於設定好的UI介面上 <br>
 
 **Function :**
 >* `Update()`: 當按下'Space'的同時，才會在特定的視野顯示欲呈現的文字<br>
 
-#### `QuitGame.cs`:[Code]()
+#### `QuitGame.cs`:[Code](https://github.com/oldman3483/10802ICG/blob/master/VR_survey_proj/Assets/QuitGame.cs)
 >按下 'esc' 鍵，會產生結束遊戲的視窗，含 'Cancel' 和 'Quit' 兩個按鈕。<br>
 
 **Function :**

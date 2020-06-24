@@ -11,7 +11,8 @@
 
 ### Scene 1: BeginScene
 ### Game Picture:
-![圖１](https://imgur.com/WGgAn6V)
+[Begin Scene](https://imgur.com/WGgAn6V)
+![begin](https://i.imgur.com/WGgAn6V.png){:height="50%" width="50%"}
 ### Objects:
 #### Scene 1 Object Hierarchy
 * Directional Light : 場景的光線

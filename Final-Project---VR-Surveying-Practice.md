@@ -1,25 +1,40 @@
 ## Final Project -- VR Surveying Practice
 
-### Game Picture:
-
 ### Document:
+> 啟動遊戲時，會先進入`BeginScene`，顯示遊玩方法以及`Start`按鈕，按下按鈕，會進入`GameScene`<br>
+> 主遊戲視角為使用者第一人稱視角，可利用'w', 's', 'a' 和 'd' 鍵 '向前', '向後', '向左' 和 '向右'移動，按住滑鼠左鍵旋轉視野<br>
+> 按下 'T' 可拿取全測站，'P' 可放置全測站至使用者的位置
+> 按下 'c' 可進入全測站鏡筒視角，再按一次即可恢復視角至第一人稱<br>
+> 利用方向鍵操控全測站轉角<br> 
+> 按下 'LeftAlt' 可歸零水平轉角，按下 'Space' 
 
 ### Scene 1: BeginScene
+### Game Picture:
+### Objects:
+#### Scene 1 Object Hierarchy
+* Directional Light : 場景的光線
+* MainCamera : 呈現畫面的相機
+* Canvas : 存放各式介面物件與按鈕 
+* GameManager : 讓Canvas中的Start button 可以啟動功能，藉此切換場景，掛載`GameManager1.cs`
+### Script:
+#### `GameManager1.cs`:[Code]()
+**Function :**
+> * `OnStartGame()`: 切換至另外一個Scene
 
 ### Scene 2: GameScene
-
+### Game Picture:
 ### Objects:
-#### Object Hierarchy
+#### Scene 2 Object Hierarchy
 * Directional Light : 場景的光線
 * map : 以下區塊為各項地圖上放置的物件<br>
-> desert4_building1: 作為練習測量的物件<br>
-desert4_building2: 作為練習測量的物件<br>
-Mirror1 : 作為測量所需的稜鏡之一<br>
-Mirror2 : 作為測量所需的稜鏡之一<br><tb> 
-Ground : 環境的地面<br>
-instrument : 包含三角架與全測站物件<br>
-> > Tripod : 三角架模型 <br>
-> > Leica : 全測站模型，掛載 `totalStation.cs`<br>
+> * desert4_building1: 作為練習測量的物件<br>
+> * desert4_building2: 作為練習測量的物件<br>
+> * Mirror1 : 作為測量所需的稜鏡之一<br>
+> * Mirror2 : 作為測量所需的稜鏡之一<br><tb> 
+> * Ground : 環境的地面<br>
+> * instrument : 包含三角架與全測站物件<br>
+> > * Tripod : 三角架模型 <br>
+> > * Leica : 全測站模型，掛載 `totalStation.cs`<br>
 * player : 作為玩家的物件， 掛載 `FreeCameraEntity.cs`和`PlayerBehave`
 * Quit : 掛載`QuitGame.cs`
 * cam_center : 作為切換視角之用，掛載`CameraCenter.cs `

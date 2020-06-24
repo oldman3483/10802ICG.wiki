@@ -12,9 +12,9 @@
 
 ### Script:
 #### FreeCamera:[Code]()
-用於Player Object 
+使用於Player Object作為使用者視角，進行走動與操作儀器。
 **Function :**
-* Start(): Initialize the position of the mouse. <br>
+* Start(): 初始化滑鼠的位置，用於之後能利用滑鼠看不同方向 <br>
 * Update(): By pressing the 'w', 's', 'a', 'd', 'z', and 'x', the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is. <br>
 
 #### CameraCenter:[Code]()

@@ -23,10 +23,11 @@
 #### CameraCenter:[Code]()
 本專案中設置兩個鏡頭，此Script作為鏡頭的中控台可利用按鍵 'c' 進行鏡頭切換。<br>
 **Function :**
-* SelectCamera():
-* NextCamera():
-* Start():
-* Update():
+* Start():選擇特定index的相機作為呈現畫面
+* Update():假如有按 'c' 的話將會選擇下一個index的相機最為呈現畫面
+* SelectCamera(): 啟用特定index的相機
+* NextCamera(): 相機index+1, 但不會大於向技術目
+
 
 #### TeleCam:[Code]()
 

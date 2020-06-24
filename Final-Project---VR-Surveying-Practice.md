@@ -4,12 +4,12 @@
 
 ### Document:
 
-### Script:
 
 ### Objects:
+map
 
 
-
+### Script:
 #### FreeCamera:[Code]()
  The sight will move to where the mouse is, and the camera will move by the keyboard. <br> 
 **Function :**
@@ -23,6 +23,10 @@
 #### TeleCam:[Code]()
 
 #### totalStation:[Code]()
+
+#### PlayerBehave:[Code]()
+
+#### ShowResultText:[Code]()
 
 #### QuitGame:[Code]()
 

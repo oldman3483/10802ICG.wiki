@@ -23,6 +23,10 @@
 #### CameraCenter:[Code]()
 本專案中設置兩個鏡頭，此Script作為鏡頭的中控台可利用按鍵 'c' 進行鏡頭切換。<br>
 **Function :**
+* SelectCamera():
+* NextCamera():
+* Start():
+* Update():
 
 #### TeleCam:[Code]()
 
@@ -37,14 +41,15 @@
 #### PlayerBehave:[Code]()
 掛載在Player Object上，模擬拿取和放下全測站的功能。<br>
 **Function :**
+* Update(): 藉由按下 'T' 可以拿起儀器，按下 'P' 放置儀器在Player所在的位置<br>
 
 #### ShowResultText:[Code]()
 呈現計算後的數值於設定好的UI介面上
 **Function :**
-* Update(): 當按下'Space'的同時，才會在特定的視野顯示欲呈現的文字
+* Update(): 當按下'Space'的同時，才會在特定的視野顯示欲呈現的文字<br>
+
 #### QuitGame:[Code]()
 按下 'esc' 鍵，會產生結束遊戲的視窗，含 'Cancel' 和 'Quit' 兩個按鈕。<br>
-
 **Function :**
 * GUIAlphaColor_0_to_1(): 讓視窗出現時是漸變的出現，利用調整alpha值的方法
 * Awake(): 在螢幕中間產生方形的視窗介面

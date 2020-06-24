@@ -43,8 +43,8 @@
 * RecoverDetectObject():
 * CalculateDistance():
 * IsMirror():
-* CalculateAngle():
-* SetAngleZero():
+* CalculateAngle(): 計算水平旋轉至當下位置時的角度
+* SetAngleZero(): 將水平轉角的初始值歸0
 
 
 #### PlayerBehave:[Code]()
@@ -67,4 +67,4 @@
 * Update(): 按下 'escape' 鍵就會產生視窗
 
 ### Extra:
-利用sprite 與 sprite mask 的相互搭配
+利用sprite 與 sprite mask 的相互搭配產生模擬鏡筒與具有十字絲可瞄準的畫面(如下圖)

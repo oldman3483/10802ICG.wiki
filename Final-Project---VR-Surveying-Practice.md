@@ -30,8 +30,9 @@
 
 
 #### TeleCam:[Code]()
-
+當垂直轉角>90會有鏡頭反轉的問題，此程式將會將鏡頭旋轉回來
 **Function :**
+* Update() : 偵測目前的垂直轉角，超過一定角度，將會旋轉鏡頭
 
 #### totalStation:[Code]()
 作為全測站的操作程式，利用方向鍵對全測站進行水平與垂直旋轉。<br>
@@ -48,12 +49,12 @@
 
 
 #### PlayerBehave:[Code]()
-掛載在Player Object上，模擬拿取和放下全測站的功能。<br>
+掛載在Player Object上，模擬拿取和放下全測站的功能 <br>
 **Function :**
 * Update(): 藉由按下 'T' 可以拿起儀器，按下 'P' 放置儀器在Player所在的位置<br>
 
 #### ShowResultText:[Code]()
-呈現計算後的數值於設定好的UI介面上
+呈現計算後的數值於設定好的UI介面上 <br>
 **Function :**
 * Update(): 當按下'Space'的同時，才會在特定的視野顯示欲呈現的文字<br>
 

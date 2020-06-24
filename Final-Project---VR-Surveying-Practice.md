@@ -10,22 +10,27 @@
 
 ### Objects:
 #### Object Hierarchy
-* map <br>
+* Directional Light : 場景的光線
+* map : 以下區塊為各項地圖上放置的物件<br>
 > desert4_building1: 作為練習測量的物件<br>
 desert4_building2: 作為練習測量的物件<br>
 Mirror1 : 作為測量所需的稜鏡之一<br>
 Mirror2 : 作為測量所需的稜鏡之一<br><tb> 
 Ground : 環境的地面<br>
 instrument : 包含三角架與全測站物件<br>
-
-
+> > Tripod : 三角架模型 <br>
+> > Leica : 全測站模型，掛載 `totalStation.cs`<br>
+* player : 作為玩家的物件， 掛載 `FreeCameraEntity.cs`和`PlayerBehave`
+* Quit : 掛載`QuitGame.cs`
+* cam_center : 作為切換視角之用，掛載`CameraCenter.cs `
+* Canvas : 放置各種UI介面的呈現物件
 
 ### Script:
-#### FreeCamera:[Code]()
+#### `FreeCameraEntity.cs`:[Code]()
 > 使用於Player Object作為使用者視角，進行走動與操作儀器。<br>
 
 **Function :**
->* Start(): 初始化滑鼠的位置，用於之後能利用滑鼠旋轉視野方向 <br>
+>* `Start()`: 初始化滑鼠的位置，用於之後能利用滑鼠旋轉視野方向 <br>
 >* Update(): 使用 'w', 's', 'a' 和 'd' 鍵 '向前', '向後', '向左' 和 '向右' 移動視角。按住滑鼠左鍵即可移動視野，視野將會隨著滑鼠位置移動。 <br>
 
 #### CameraCenter:[Code]()

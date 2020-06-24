@@ -12,7 +12,7 @@
 
 ### Script:
 #### FreeCamera:[Code]()
-用於
+用於Player Object 
 **Function :**
 * Start(): Initialize the position of the mouse. <br>
 * Update(): By pressing the 'w', 's', 'a', 'd', 'z', and 'x', the free camera moves forward, backward, left, right, down, and up.  By clicking the left button of the mouse, the sight moves (the camera won't move) toward to where the mouse is. <br>

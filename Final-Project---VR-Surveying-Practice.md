@@ -31,23 +31,23 @@ instrument : 包含三角架與全測站物件<br>
 
 **Function :**
 >* `Start()`: 初始化滑鼠的位置，用於之後能利用滑鼠旋轉視野方向 <br>
->* Update(): 使用 'w', 's', 'a' 和 'd' 鍵 '向前', '向後', '向左' 和 '向右' 移動視角。按住滑鼠左鍵即可移動視野，視野將會隨著滑鼠位置移動。 <br>
+>* `Update()`: 使用 'w', 's', 'a' 和 'd' 鍵 '向前', '向後', '向左' 和 '向右' 移動視角。按住滑鼠左鍵即可移動視野，視野將會隨著滑鼠位置移動。 <br>
 
-#### CameraCenter:[Code]()
+#### `CameraCenter.cs`:[Code]()
 >本專案中設置兩個鏡頭，此Script作為鏡頭的中控台可利用按鍵 'c' 進行鏡頭切換。<br>
 
 **Function :**
->* Start():選擇特定index的相機作為呈現畫面
->* Update():假如有按 'c' 的話將會選擇下一個index的相機最為呈現畫面
->* SelectCamera(): 啟用特定index的相機
->* NextCamera(): 相機index+1, 但不會大於向技術目
+>* `Start()`:選擇特定index的相機作為呈現畫面
+>* `Update()`:假如有按 'c' 的話將會選擇下一個index的相機最為呈現畫面
+>* `SelectCamera()`: 啟用特定index的相機
+>* `NextCamera()`: 相機index+1, 但不會大於向技術目
 
 
-#### TeleCam:[Code]()
+#### `TeleCam.cs`:[Code]()
 >當垂直轉角>90會有鏡頭反轉的問題，此程式將會將鏡頭旋轉回來
 
 **Function :**
->* Update() : 偵測目前的垂直轉角，超過一定角度，將會旋轉鏡頭
+>* `Update()` : 偵測目前的垂直轉角，超過一定角度，將會旋轉鏡頭
 
 #### totalStation:[Code]()
 >作為全測站的操作程式，利用方向鍵對全測站進行水平與垂直旋轉。<br>

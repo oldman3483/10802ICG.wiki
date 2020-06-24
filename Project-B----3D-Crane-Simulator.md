@@ -43,13 +43,6 @@ Detect whether something is lay on the top of the building, if yes, turn the obj
 * OnCollisionStay(Collision collision):After collision, if it stay at the same place, still change the color to green.<br>
 * OnCollisionExit(Collision collision):After collision, if it stops colliding, turn the color back to blue. <br> 
 
-#### CameraCenter:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/CameraCenter.cs)
-There are two camera in the scene, one is the free camera which can be controlled by the mouse and keyboard to move the camera, the other one is under the volley toward to the floor. Utilize camera center to switch above two camera by pressing "C" .<br>
-**Function :** <br>
-* Start(): Initialize the index 0 camera.<br>
-* Update(): Check whether switch the camera.<br>
-* NextCamera(): Choose next index of camera.<br>
-* SelectCamera(int index): Select the specific index of camera.<br>
  
 #### FreeCamera:[Code](https://github.com/oldman3483/10802ICG/blob/master/projb_crane2/Assets/FreeCamera.cs)
  The sight will move to where the mouse is, and the camera will move by the keyboard. <br> 

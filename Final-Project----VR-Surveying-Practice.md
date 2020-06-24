@@ -11,8 +11,8 @@
 
 ### Scene 1: BeginScene
 ### Game Picture:
-[Begin Scene](https://imgur.com/WGgAn6V)
-![begin](https://i.imgur.com/WGgAn6V.png){:height="50%" width="50%"}
+ <img src="https://i.imgur.com/WGgAn6V.png" width = "250" height = "350" alt="Begin Scene" align=center />
+
 ### Objects:
 #### Scene 1 Object Hierarchy
 * Directional Light : 場景的光線
@@ -26,6 +26,13 @@
 
 ### Scene 2: GameScene
 ### Game Picture:
+ <img src="https://i.imgur.com/ktgtu1w.png" width = "480" height = "300" alt="GameScene1" align=center />
+ <img src="https://i.imgur.com/ivRxSSZ.png" width = "480" height = "300" alt="GameScene2" align=center /> <br>
+ <img src="https://i.imgur.com/Gwc7xS7.png" width = "480" height = "300" alt="Target1" align=center />
+ <img src="https://i.imgur.com/PywNemb.png" width = "480" height = "300" alt="Target2" align=center /> <br> 
+ <img src="https://i.imgur.com/1bWmPDo.png" width = "480" height = "300" alt="Target2" align=center /> 
+ <img src="https://i.imgur.com/ZocfSlR.png" width = "480" height = "300" alt="Target2" align=center /> <br>
+
 ### Objects:
 #### Scene 2 Object Hierarchy
 * Directional Light : 場景的光線

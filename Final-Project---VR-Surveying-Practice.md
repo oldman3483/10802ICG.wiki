@@ -38,6 +38,14 @@
 可將全測站起始角度設置為0，且可計算操作全測站時的水平轉角以及與測得物體的距離。<br>
 設有免稜鏡與稜鏡的模式，利用'n', 'm' 鍵切換。<br>
 **Function :**
+* Update():
+* DetectObject():
+* RecoverDetectObject():
+* CalculateDistance():
+* IsMirror():
+* CalculateAngle():
+* SetAngleZero():
+
 
 #### PlayerBehave:[Code]()
 掛載在Player Object上，模擬拿取和放下全測站的功能。<br>
@@ -57,3 +65,6 @@
 * OnGUI(): 顯示視窗
 * QuitWindow(int windowID): 在視窗內寫入文字與加上兩個按鈕，分別是 'Quit' 和 'Cancel'
 * Update(): 按下 'escape' 鍵就會產生視窗
+
+### Extra:
+利用sprite 與 sprite mask 的相互搭配
